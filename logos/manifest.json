@@ -1,5 +1,5 @@
 {
-"version": "d748d399",
+"version": "66edb681",
 "size": 96,
 "ids": [
 "achievement-first",
@@ -39,6 +39,7 @@
 "times-2",
 "toll-gate",
 "west-warwick",
-"westerly"
+"westerly",
+"woonsocket"
 ]
 }
