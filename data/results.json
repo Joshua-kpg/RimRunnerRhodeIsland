@@ -1,4 +1,18 @@
 {
  "about": "RimRunnerRhodeIsland 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
- "finals": {}
+ "finals": {
+  "1e76e223-43b6-40a2-b77e-ebcfc03af7c8": {
+   "awayMp": "50ac36fc-3f3b-4641-a242-5300f393a21c",
+   "awayScore": 66,
+   "date": "2026-12-10",
+   "forfeit": false,
+   "gameId": "ri26-0009",
+   "homeMp": "b243bfd9-3fd9-4c84-99ca-5fea86aa34e2",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  }
+ }
 }
