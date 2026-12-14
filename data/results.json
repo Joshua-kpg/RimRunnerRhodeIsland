@@ -42,16 +42,16 @@
   },
   "2fd7de2e-9c5f-4fe3-b1b4-cec82ad38b34": {
    "awayMp": "b26ad172-288a-46e1-a9ee-e3127f7fc214",
-   "awayScore": 38,
+   "awayScore": 26,
    "date": "2026-12-12",
    "forfeit": false,
    "gameId": "ri26-0018",
    "homeMp": "0bb9b874-f8d1-4493-bfa7-8e74efedab10",
-   "homeScore": 31,
+   "homeScore": 70,
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
-   "winner": "away"
+   "winner": "home"
   },
   "4a5f2f5f-5462-4660-97b1-1698029e358a": {
    "awayMp": "f16c5d55-7e05-48cf-a411-94f577374f4a",
@@ -183,6 +183,32 @@
    "state": "applied",
    "winner": "away"
   },
+  "8c7be26a-d6f4-49bb-a2e7-cea4680c0233": {
+   "awayMp": "a3ba13c3-bd02-429e-a226-3fc89024cd73",
+   "awayScore": 86,
+   "date": "2026-12-13",
+   "forfeit": false,
+   "gameId": "ri26-0026",
+   "homeMp": "1e7deec6-4c21-4303-b757-ac63cd31dd1a",
+   "homeScore": 56,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "90215f1f-dce4-4825-bdb9-aac467030721": {
+   "awayMp": "b26ad172-288a-46e1-a9ee-e3127f7fc214",
+   "awayScore": 17,
+   "date": "2026-12-11",
+   "forfeit": false,
+   "gameId": "ri26-0010",
+   "homeMp": "693f0a80-01c2-40cf-9de0-c587c9874b23",
+   "homeScore": 40,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "91c9a061-ac2c-456d-842b-82d904fb1018": {
    "awayMp": "21f18b8a-9813-4d4e-9d2d-7ad3d73f0a6b",
    "awayScore": 33,
@@ -208,6 +234,19 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "c13ce966-e99d-4638-8328-5a98ad19f0cd": {
+   "awayMp": "a3ba13c3-bd02-429e-a226-3fc89024cd73",
+   "awayScore": 75,
+   "date": "2026-12-13",
+   "forfeit": false,
+   "gameId": "ri26-0024",
+   "homeMp": "68d0869b-8547-4177-bbb1-ca6d14d0b1e8",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
   },
   "faa65095-2d55-463d-ad1d-b1c00d3a538c": {
    "awayMp": "5788cc18-6727-47ae-8abc-56f9584f6202",
