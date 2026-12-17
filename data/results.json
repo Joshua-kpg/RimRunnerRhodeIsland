@@ -525,6 +525,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "ce7bd149-8057-4d8e-877e-f3098e9112c6": {
+   "awayMp": "c1d84678-8a07-4b40-84fc-0b91b99f5cc7",
+   "awayScore": 45,
+   "date": "2026-12-16",
+   "forfeit": false,
+   "gameId": "ri26-0046",
+   "homeMp": "75a9a824-4f20-44e7-9a34-11f2cf4dbd05",
+   "homeScore": 86,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "e5461a0e-912c-4e77-8380-5ebab3acb123": {
    "awayMp": "693f0a80-01c2-40cf-9de0-c587c9874b23",
    "awayScore": 29,
